@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <string.h>
 #include <stdbool.h>
-/**
+**
  * @brief This function searches for a pattern in the given text using
  * the naïve pattern matching algorithm.
  *
@@ -9,9 +9,8 @@
  * @param pattern The pattern to be searched in the text.
  *
  * @return Returns the first position of the pattern if found;
- * otherwise, returns -1.
- */
-int pattern_matching(char *text, char *pattern)
+* // otherwise, returns - 1. * //
+    int pattern_matching(char *text, char *pattern)
 {
     int text_len = strlen(text);
     int pattern_len = strlen(pattern);
