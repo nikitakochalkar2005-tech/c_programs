@@ -42,8 +42,8 @@ class LinearSearch {
 
     /**
      * @brief this function sorting the elements of array
-     * @param konte array ko sort karana hai
-     * @param
+     * @param array konte array ko sort karana hai
+     * @param size array ki size kitani hogi
      *
      */
     static void sortArrayElements(int array[], int size) {
@@ -65,7 +65,7 @@ class LinearSearch {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         int size = 5;
-        int array[] = {4, 3, 1, 6, 5};
+        int[] array = {4, 3, 1, 6, 5};
         System.out.println("press 1 to print the array elements:");
         System.out.println("press 2 to search a array element:");
         System.out.println("press 3 to delete a index value:");
